@@ -1,0 +1,122 @@
+#competitions {
+  --ink:#101d40; --blue:#1748ef; --muted:#4c5d7d;
+  position:relative; isolation:isolate; overflow:clip; color:var(--ink);
+  padding:clamp(24px,3vw,52px) clamp(18px,6.4vw,120px) 38px;
+  background:radial-gradient(ellipse at 80% 6%,#dce3ff 0,transparent 42%),linear-gradient(120deg,#eff2ff,#fbfbff 44%,#e8ecfd);
+}
+#competitions::before {
+  content:"";position:absolute;pointer-events:none;z-index:-1;
+  inset:-38% -18% 49% -8%;border:1px solid white;border-radius:50%;transform:rotate(-12deg);
+  box-shadow:0 20px 0 #ffffff32,0 65px 0 #cbd6ff27,0 105px 0 #ffffff36;
+}
+.archive-head {display:grid;grid-template-columns:26% 74%;align-items:center;min-height:clamp(206px,16vw,290px)}
+.archive-title {position:relative;z-index:2}
+.archive-title h2 {font-size:clamp(42px,4.1vw,80px);line-height:1.22;letter-spacing:-.045em;font-weight:850;margin:.13em 0 .16em;white-space:nowrap}
+.archive-title h2 span {color:var(--blue)}
+.archive-title p:last-child {font-weight:500;line-height:1.6;font-size:clamp(13px,1vw,18px);letter-spacing:.05em}
+.archive-title::after {content:"";display:block;width:32px;height:2px;background:var(--blue);margin-top:16px}
+.archive-kicker {font:700 clamp(10px,.84vw,15px)/1.3 Arial,sans-serif;letter-spacing:.21em}
+.archive-kicker::after {content:"";display:inline-block;vertical-align:middle;background:#6578ab;width:2.8em;height:1px;margin-left:.7em}
+.archive-stage {position:relative;height:100%;min-width:0;pointer-events:none}
+
+.archive-stage::before {content:"";position:absolute;inset:74% -2% 2%;background:radial-gradient(ellipse,#5f76da72,transparent 70%);transform:rotate(-3deg)}
+.archive-orbit {position:absolute;inset:16% -4% 11% 5%;border:1px solid #ffffffdf;border-right-color:#6583ff;border-top-color:#aabaff;border-radius:50%;transform:rotate(-9deg)}
+.archive-orbit::after {content:"";position:absolute;right:11%;top:3%;width:6px;height:6px;border-radius:50%;background:#3055ff}
+.archive-art {background:linear-gradient(155deg,#fff 26%,#eef2ff 65%,#bacbff);overflow:hidden}
+.archive-art[data-cover="cmit"] {background:linear-gradient(130deg,#122e60,#071732);color:white}
+#competitions .filter-panel {display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;margin:22px 0 18px;border:0}
+#competitions .filter-row {order:-1;display:flex;gap:5px;padding:0}
+#competitions .filter-row button,.archive-detail,#competitions .search-box,#competitions .level-label {border:1px solid #c4cde7;border-radius:24px;background:#fafbff;color:#1d2e50;box-shadow:0 2px 4px #3a528410}
+#competitions .filter-row button {font-weight:650;padding:7px 12px;min-height:36px}
+#competitions .filter-row button[aria-pressed=true],#competitions .archive-detail {color:white;background:linear-gradient(118deg,#235dff,#122e94);border-color:transparent}
+#competitions #reset-filters {text-decoration:none;color:#465778}
+#competitions .search-row {display:flex;flex:1;gap:7px;border:0;min-width:min(100%,300px)}
+#competitions .search-box {padding:0 12px;gap:6px;min-height:36px}
+#competitions .search-box input {font-size:12px;padding:7px 0}
+#competitions .search-box .mono,#competitions .level-label>span {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+#competitions .level-label select {width:92px;min-height:36px;padding:5px 9px;max-width:100%;text-align:start}
+#result-count {white-space:nowrap;font-size:12px;font-weight:650}
+#result-count strong {color:#214bec;font:750 28px/1 Arial;vertical-align:middle}
+#competitions #competition-grid {position:relative;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;grid-auto-rows:1fr}
+#competitions .competition {isolation:isolate;display:grid;grid-template-columns:38px minmax(0,1fr) 31%;gap:12px;padding:10px 7px 10px 15px;border:1px solid #fff;border-radius:12px;
+ background:linear-gradient(108deg,#fff 10%,#f6f7ff 70%,#e1e9ff);box-shadow:0 5px 14px #34467e18,inset 0 0 0 1px #d7def45c}
+.archive-index {padding-top:3px;line-height:1.05;font-family:Arial,sans-serif}
+.archive-index b {font-size:22px}.archive-index small {display:block;color:#314d9d;margin-top:4px;font-size:11px}
+#competitions .card-info {min-height:0;min-width:0;padding:0;align-self:stretch}
+#competitions .card-topline {color:#536485;font-size:11px;min-height:0;font-weight:600}
+#competitions h3 {font-size:clamp(17px,1.32vw,23px);line-height:1.35;padding:3px 0;font-weight:750;letter-spacing:-.02em}
+#competitions .card-summary {font-size:12px;color:#485877;padding:0 0 6px}
+#competitions .card-bottom {border:0;padding:0;justify-content:flex-start;gap:5px;flex-wrap:wrap}
+#competitions .card-bottom :is(a,button) {display:inline-flex;align-items:center;justify-content:center;line-height:1.2;min-height:29px;border-radius:8px;font-size:11px;font-weight:650;padding:4px 10px;gap:5px}
+#competitions .card-bottom :is(a,.official-status) {background:#fff9;border:1px solid #c5cee5}
+#competitions .card-bottom svg {width:12px;height:12px}
+.archive-art {position:relative;align-self:stretch;min-height:92px;border-radius:7px;display:grid;place-items:center;isolation:isolate}
+.archive-art::before{content:"";position:absolute;z-index:-1;width:155%;height:110%;left:-18%;bottom:12%;border-radius:50%;border-bottom:2px solid #fff;box-shadow:0 7px 0 #fff8,0 16px 0 #b8c7fb66,0 27px 0 #fff8;transform:rotate(-17deg)}
+.archive-art .official-cover {position:absolute;inset:0;height:100%;width:100%;object-fit:contain}
+.archive-art .cover-placeholder{position:relative;inset:auto;text-align:center;padding:5px;line-height:1.2}
+.archive-art .cover-placeholder strong{font-size:14px}
+#competitions .archive-note {margin:20px 0 0;color:#506080}
+@media(max-width:1050px) {
+ #competitions #competition-grid {grid-template-columns:minmax(0,1fr)}
+ .archive-head {grid-template-columns:32% 68%}
+ #competitions .competition {grid-template-columns:48px minmax(0,1fr) 34%}
+}
+@media(max-width:600px) {
+ #competitions {padding:25px 14px}
+ .archive-head {display:block}.archive-title h2 {font-size:42px}
+ .archive-title p:last-child br {display:none}.archive-title::after {margin-top:8px}
+ .archive-stage {height:138px;margin:0 6px}
+ #competitions .filter-panel {gap:8px;margin:6px 0 12px}
+ #competitions .filter-row {max-width:100%;overflow-x:auto;flex-wrap:nowrap;padding:3px 1px 5px}
+ #competitions .filter-row button {white-space:nowrap;min-height:44px}
+ #competitions .search-row {min-width:0;flex:1 1 180px}
+ #competitions .level-label select {width:90px;min-height:44px}
+ #result-count strong {font-size:22px}
+ #competitions .competition {grid-template-columns:minmax(0,1fr) 29%;gap:6px;padding:12px;align-content:start}
+ .archive-index {grid-column:1;display:flex;align-items:baseline;gap:4px;padding:0}.archive-index b {font-size:16px}
+ #competitions .card-info {display:contents}
+ #competitions .card-topline {grid-column:1;grid-row:2}
+ #competitions .competition h3 {grid-column:1;grid-row:3;padding:0;font-size:18px}
+ #competitions .card-summary {grid-column:1/-1;padding:0}
+ .archive-art {grid-column:2;grid-row:1/4;min-height:68px}
+ #competitions .card-bottom {grid-column:1/-1}
+ #competitions .card-bottom :is(a,button) {min-height:44px;padding-inline:12px}
+}
+
+/* A measured window removes the exhibition sheet's outer matte uniformly. */
+.archive-mark {position:relative;display:grid;place-items:center;container-type:size;min-width:0;min-height:0;width:100%;height:100%}
+.archive-mark>span {position:relative;width:min(88cqw,calc(86cqh * var(--ratio)));aspect-ratio:var(--ratio);overflow:hidden}
+#competitions .archive-mark .official-cover {position:absolute;inset:50% auto auto 50%;width:var(--sheet);height:auto;max-width:none;padding:0;transform:translate(var(--cx),var(--cy))}
+.archive-art[data-cover="cmit"],.competition[data-id="cmit"] .archive-art {background:linear-gradient(145deg,#1d345c,#142239)}
+.competition[data-id="huacan"] .archive-art {background:linear-gradient(130deg,#ffeeff,#f4c0ea)}
+.competition[data-id="ncccu"] .archive-art {background:linear-gradient(140deg,#364c47,#1e302f)}
+.archive-orbit {border-top-color:#ffffff66}
+.archive-detail span {display:inline-block;transition:translate .2s}
+.filter-row button svg {width:15px;height:15px;vertical-align:-3px;margin-right:4px}
+@media (hover:hover) and (pointer:fine) {
+ #competitions .competition.lit {border-color:#809fff;box-shadow:0 8px 20px #3656b12b}
+ #competitions .competition.lit::after {content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;background:radial-gradient(180px circle at var(--mx) var(--my),#dde7ffaf,transparent)}
+}
+@media(prefers-reduced-motion:no-preference) {
+ #competitions .competition {transition:border-color .22s,box-shadow .22s,transform .22s}
+ #competitions .competition.lit {transform:perspective(1200px) translateY(-5px) rotateX(var(--rx)) rotateY(var(--ry))}
+ .competition.lit .archive-art::before {translate:var(--shift) 0}
+ .competition.lit .archive-detail span {translate:3px 0}
+}
+
+
+@media(min-width:601px) {
+ .archive-art {clip-path:polygon(8% 0,100% 0,100% 100%,0 100%);padding-left:5%}
+}
+
+/* The layout boxes are the landing slots. Their actual articles and existing
+   cover elements travel, then surrender their transforms to normal hover. */
+#competitions .archive-head {min-height:0}
+#competitions .archive-stage {min-height:80px}
+#competitions .archive-stage::before {display:none}
+#competitions .archive-orbit {inset:25% 0 5% 6%}
+#competition-grid.in-flight .competition {transition:none;will-change:transform}
+
+#competition-grid.in-flight {z-index:1}
+#competitions .filter-panel {position:relative;z-index:2}
+@media(max-width:600px) {#competitions .archive-stage {display:none}}

@@ -1,0 +1,22 @@
+name: Check both public sites
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions: {}
+jobs:
+  uptime:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        base: ['https://creative-compass-studio.netlify.app', 'https://aurora414-art.github.io/creative-compass-mirror']
+    steps:
+      - name: Verify page and competition image
+        env:
+          BASE: ${{ matrix.base }}
+        run: |
+          curl --retry 2 --fail --location --max-time 30 "$BASE/" -o /tmp/home
+          grep -q 'competition-grid' /tmp/home
+          curl --retry 2 --fail --location --max-time 30 "$BASE/assets/competition-covers/cmit-header.webp" -o /tmp/cover
+          file /tmp/cover | grep -i webp

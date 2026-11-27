@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="数字媒体设计主题展板">
+  <rect width="1200" height="900" fill="#f2f1ec"/>
+  <rect x="80" y="174" width="1040" height="540" fill="#e3eaf0"/>
+  <g fill="#173447" font-family="Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle">
+    <text x="600" y="415" font-size="119" font-weight="700" letter-spacing="8">数字媒体设计</text>
+    <text x="600" y="510" font-family="Arial,sans-serif" font-size="33" letter-spacing="8">DIGITAL MEDIA DESIGN</text>
+  </g>
+  <g fill="none" stroke="#54788e" stroke-width="4">
+    <path d="M120 256v-42h42m876 0h42v42M120 632v42h42m876 0h42v-42"/>
+  </g>
+</svg>
