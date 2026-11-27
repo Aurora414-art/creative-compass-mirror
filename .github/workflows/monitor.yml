@@ -19,4 +19,5 @@ jobs:
           curl --retry 2 --fail --location --max-time 30 "$BASE/" -o /tmp/home
           grep -q 'competition-grid' /tmp/home
           curl --retry 2 --fail --location --max-time 30 "$BASE/assets/competition-covers/cmit-header.webp" -o /tmp/cover
-          file /tmp/cover | grep -i webp
+          test "$(head -c 4 /tmp/cover)" = RIFF && test "$(dd if=/tmp/cover bs=1 skip=8 count=4 status=none)" = WEBP
+
